@@ -14,7 +14,7 @@ It answers questions like:
 Claude Code, Cursor, Codex and other agents that read skills:
 
 ```bash
-npx skills add OWNER/unslopify-skill
+npx skills add sagarmandakki/unslopify-skill
 ```
 
 Or copy the one file yourself:

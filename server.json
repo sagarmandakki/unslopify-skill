@@ -5,5 +5,14 @@
   "description": "Checks if Google and AI assistants can read a website, and returns a fix prompt per problem.",
   "version": "1.0.0",
   "websiteUrl": "https://unslopifythis.com/skill/",
-  "remotes": [{ "type": "streamable-http", "url": "https://unslopifythis.com/mcp" }]
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://unslopifythis.com/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/sagarmandakki/unslopify-skill",
+    "source": "github"
+  }
 }
