@@ -1,5 +1,7 @@
 # Unslopify: website audit skill and MCP server for Claude Code, Cursor and Codex
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/sagarmandakki-unslopify-skill-k8dwms?v=3939e8ecd3f7671dd43232fe021b1438)](https://m8ven.ai/mcp/sagarmandakki-unslopify-skill-k8dwms?s=readme)
+
 Checks whether Google, ChatGPT, Claude and Perplexity can read your website, finds what makes it look AI-made, and fixes both in your code. Made for sites built with Lovable, Bolt, v0, Cursor and Claude Code. Free, no account, no API key.
 
 It answers questions like:

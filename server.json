@@ -3,8 +3,20 @@
   "name": "com.unslopifythis/unslopify",
   "title": "Unslopify website scanner",
   "description": "Checks if Google and AI assistants can read a website, and returns a fix prompt per problem.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://unslopifythis.com/skill/",
+  "icons": [
+    {
+      "src": "https://unslopifythis.com/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["128x128"]
+    },
+    {
+      "src": "https://unslopifythis.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
